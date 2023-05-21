@@ -1,0 +1,1 @@
+[Class Diagram](https://github.com/Testing-Game-SAD-2023/T1-G20/blob/main/images/Class%20Diagram1.jpg)
